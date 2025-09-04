@@ -1,8 +1,9 @@
 import React from "react";
 import BannerBackground from "../Assets/home-banner-background.png";
-import BannerImage from "../Assets/home-banner-image.png";
+import BannerImage from "../Assets/home-banner-child-image.png";
 import Navbar from "./Navbar";
 import { FiArrowRight } from "react-icons/fi";
+import { FaPhoneAlt } from "react-icons/fa";
 
 const Home = () => {
   return (
@@ -13,15 +14,18 @@ const Home = () => {
           <img src={BannerBackground} alt="" />
         </div>
         <div className="home-text-section">
+          <span className="contact-num">
+            <FaPhoneAlt style={{ fontSize: '20px', marginRight: '8px' }} /> Info Desk - 9550889188
+          </span>
           <h1 className="primary-heading">
-            Your Favourite Food Delivered Hot & Fresh
+            Building Confidence Through Communication
           </h1>
           <p className="primary-text">
-            Healthy switcher chefs do all the prep work, like peeding, chopping
-            & marinating, so you can cook a fresh food.
+            At Navyasree Speech Therapy, we specialize in providing personalized therapy sessions for children to help them with speech,
+            language, and communication challenges. Let’s work together to build your child's confidence and abilities!
           </p>
           <button className="secondary-button">
-            Order Now <FiArrowRight />{" "}
+            Book a Session <FiArrowRight />{" "}
           </button>
         </div>
         <div className="home-image-section">

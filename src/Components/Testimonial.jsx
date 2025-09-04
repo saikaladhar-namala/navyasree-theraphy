@@ -1,5 +1,5 @@
 import React from "react";
-import ProfilePic from "../Assets/john-doe-image.png";
+import Children from "../Assets/student.png";
 import { AiFillStar } from "react-icons/ai";
 
 const Testimonial = () => {
@@ -9,15 +9,15 @@ const Testimonial = () => {
         <p className="primary-subheading">Testimonial</p>
         <h1 className="primary-heading">What They Are Saying</h1>
         <p className="primary-text">
-          Lorem ipsum dolor sit amet consectetur. Non tincidunt magna non et
-          elit. Dolor turpis molestie dui magnis facilisis at fringilla quam.
+          At Navyasree Speech Therapy & Child Development Center,
+          we are proud of the positive impact our therapies have on children and families.
         </p>
       </div>
-      <div className="testimonial-section-bottom">
-        <img src={ProfilePic} alt="" />
+      <div className="testimonial-section-bottom student-img">
+        <img src={Children} alt="" />
         <p>
-          Lorem ipsum dolor sit amet consectetur. Non tincidunt magna non et
-          elit. Dolor turpis molestie dui magnis facilisis at fringilla quam.
+          "Our son has made incredible progress since starting therapy at Navyasree. The team is so dedicated and patient,
+          and we’ve seen improvements in his communication,confidence, and behavior. We’re truly grateful for all the support they’ve provided."
         </p>
         <div className="testimonials-stars-container">
           <AiFillStar />
@@ -26,7 +26,7 @@ const Testimonial = () => {
           <AiFillStar />
           <AiFillStar />
         </div>
-        <h2>John Doe</h2>
+        <h2>Krishna</h2>
       </div>
     </div>
   );
